@@ -47,6 +47,12 @@ const projects = [
 
 const achievements = [
     {
+        title: "Game Jam Competition: 2nd Runner-Up",
+        issuer: "Skylab Venture Studio",
+        year: "2026",
+        pdf: "Documents/GameJam_Certificate.pdf"
+    },
+        {
         title: "Cisco Cybersecurity Beginners",
         issuer: "Cisco Networking Academy",
         year: "2024",
@@ -74,7 +80,7 @@ const achievements = [
 
 // Choose the items shown in Highlights by title.
 const projectHighlights = ["AI Enhancer Toolkit", "Oat of Ashes"];
-const achievementHighlights = ["Cisco Cybersecurity Beginners", "Network Technician Career Path", "N5 Certificate in Japanese Language Proficiency (Unofficial)", "International English Language Testing System (IELTS) – Academic"];
+const achievementHighlights = ["Cisco Cybersecurity Beginners", "Game Jam Competition: 2nd Runner-Up", "N5 Certificate in Japanese Language Proficiency (Unofficial)", "International English Language Testing System (IELTS) – Academic"];
 
 const skills = [
     {
